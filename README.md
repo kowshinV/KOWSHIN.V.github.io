@@ -2,7 +2,7 @@
 
 Semiconductor-themed personal portfolio: RTL design, ASIC flow, Tiny Tapeout (APTPU) and embedded projects.
 
-**Live site:** https://kowshinv.github.io  *(after you publish — see below)*
+**Live site:** [https://kowshinv.github.io ](https://kowshinv.github.io/KOWSHIN.V.github.io/) *(after you publish — see below)*
 
 ## Publish on GitHub Pages
 1. Create a repository named **`kowshinV.github.io`** (public).
