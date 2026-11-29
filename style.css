@@ -681,3 +681,10 @@ strong { color: var(--white); font-weight: 600; }
     z-index: 1;
 }
 
+/* Disable hover zoom only for Massive MIMO image */
+.mimo-feature-card > img,
+.mimo-feature-card:hover > img {
+    transform: none !important;
+    scale: 1 !important;
+}
+
