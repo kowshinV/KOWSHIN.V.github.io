@@ -641,15 +641,6 @@ strong { color: var(--white); font-weight: 600; }
     scale: none !important;
 }
 
-/* Prevent image clipping during card hover */
-.mimo-feature-card:hover {
-    transform: translateY(-5px);
-}
-
-.mimo-feature-card .project-content {
-    overflow: visible;
-}
-
 /* Disable hover zoom only for Massive MIMO image */
 .mimo-feature-card > img,
 .mimo-feature-card:hover > img {
