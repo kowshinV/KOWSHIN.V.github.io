@@ -377,44 +377,143 @@
         </div>
     </section>
 
-    <!-- ======================= VLSI PROJECTS ======================= -->
-    <section class="projects section" id="vlsi-projects">
+    
+<!-- ======================= VLSI PROJECTS ======================= -->
+<section class="projects section" id="vlsi-projects">
+    <div class="section-header">
+        <span class="section-tag">Digital IC Design</span>
+        <h2 class="section-title">Other <span>VLSI Projects</span></h2>
+        <p class="section-subtitle">RTL design, FPGA prototyping and digital hardware implementations built with Verilog HDL.</p>
+    </div>
 
-        <div class="section-header">
-            <span class="section-tag">Digital IC Design</span>
-            <h2 class="section-title">Other <span>VLSI Projects</span></h2>
-            <p class="section-subtitle">RTL design, FPGA prototyping and digital hardware implementations built with Verilog HDL.</p>
-        </div>
+    <div class="project-grid">
 
-        <div class="project-grid">
+        <!-- FEATURED MASSIVE MIMO PROJECT -->
+        <div class="project-card mimo-feature-card">
+            <img src="assets/projects/mimo/beamformer.png"
+                 alt="Massive MIMO Digital Beamformer ASIC implementation"
+                 loading="lazy">
 
-            <div class="project-card">
-                <img src="assets/projects/uart/uart2.png" alt="UART project" loading="lazy">
-                <div class="project-content">
-                    <h3>UART Transmitter &amp; Receiver</h3>
-                    <p>FSM-based UART transmitter and receiver in Verilog HDL, taken through RTL design, functional verification and FPGA implementation.</p>
-                    <div class="project-tags"><span>Verilog HDL</span><span>RTL</span><span>Synopsys VCS</span></div>
-                    <div class="project-buttons">
-                        <div class="flow-box project-btn" data-image="assets/projects/uart/report.png">Functional Verification</div>
-                        <a href="https://github.com/kowshinV/UART-Controller-RTL-Design-using-Verilog-HDL" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="ri-github-fill"></i> GitHub</a>
-                    </div>
+            <div class="project-content">
+                <div class="mimo-feature-label">
+                    <i class="ri-chip-line"></i> FEATURED ASIC PROJECT
+                </div>
+
+                <h3>Massive MIMO Digital Beamformer</h3>
+
+                <p>
+                    Designed a modular Massive MIMO Digital Beamformer using
+                    Verilog HDL for wireless communication applications.
+                    Performed functional verification, RTL synthesis and ASIC
+                    physical implementation using Cadence Genus and Innovus,
+                    covering floorplanning, power planning, placement, CTS,
+                    routing and timing analysis.
+                </p>
+
+                <div class="project-tags">
+                    <span>Verilog HDL</span>
+                    <span>Functional Verification</span>
+                    <span>Cadence Genus</span>
+                    <span>Cadence Innovus</span>
+                    <span>ASIC Physical Design</span>
+                    <span>RTL-to-GDSII</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="https://github.com/kowshinV/Massive-MIMO-Digital-Beamformer-ASIC"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        <i class="ri-github-fill"></i> GitHub Repository
+                    </a>
+
+                    <a href="https://github.com/kowshinV/Massive-MIMO-Digital-Beamformer-ASIC/blob/main/README.md"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        <i class="ri-file-text-line"></i> View Implementation
+                    </a>
                 </div>
             </div>
+        </div>
 
-            <div class="project-card">
-                <img src="assets/projects/single-port-ram/spr.png" alt="Single port RAM" loading="lazy">
-                <div class="project-content">
-                    <h3>Single Port RAM</h3>
-                    <p>Parameterized single-port RAM in Verilog HDL with simulation, synthesis and timing verification using Synopsys VCS.</p>
-                    <div class="project-tags"><span>Verilog HDL</span><span>Memory Design</span><span>RTL</span><span>Synopsys VCS</span></div>
-                    <div class="project-buttons">
-                        <div class="flow-box project-btn" data-image="assets/projects/single-port-ram/spr_w.png">Functional Verification</div>
-                        <a href="https://github.com/kowshinV/Single-Port-RAM-Design-using-Verilog-HDL" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="ri-github-fill"></i> GitHub</a>
+        <!-- UART PROJECT -->
+        <div class="project-card">
+            <img src="assets/projects/uart/uart2.png"
+                 alt="UART project"
+                 loading="lazy">
+
+            <div class="project-content">
+                <h3>UART Transmitter &amp; Receiver</h3>
+
+                <p>
+                    FSM-based UART transmitter and receiver in Verilog HDL,
+                    taken through RTL design, functional verification and FPGA implementation.
+                </p>
+
+                <div class="project-tags">
+                    <span>Verilog HDL</span>
+                    <span>RTL</span>
+                    <span>Synopsys VCS</span>
+                </div>
+
+                <div class="project-buttons">
+                    <div class="flow-box project-btn"
+                         data-image="assets/projects/uart/report.png">
+                        Functional Verification
                     </div>
+
+                    <a href="https://github.com/kowshinV/UART-Controller-RTL-Design-using-Verilog-HDL"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        <i class="ri-github-fill"></i> GitHub
+                    </a>
                 </div>
             </div>
         </div>
-    </section>
+
+        <!-- SINGLE PORT RAM PROJECT -->
+        <div class="project-card">
+            <img src="assets/projects/single-port-ram/spr.png"
+                 alt="Single port RAM"
+                 loading="lazy">
+
+            <div class="project-content">
+                <h3>Single Port RAM</h3>
+
+                <p>
+                    Parameterized single-port RAM in Verilog HDL with simulation,
+                    synthesis and timing verification using Synopsys VCS.
+                </p>
+
+                <div class="project-tags">
+                    <span>Verilog HDL</span>
+                    <span>Memory Design</span>
+                    <span>RTL</span>
+                    <span>Synopsys VCS</span>
+                </div>
+
+                <div class="project-buttons">
+                    <div class="flow-box project-btn"
+                         data-image="assets/projects/single-port-ram/spr_w.png">
+                        Functional Verification
+                    </div>
+
+                    <a href="https://github.com/kowshinV/Single-Port-RAM-Design-using-Verilog-HDL"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        <i class="ri-github-fill"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- ======================= END VLSI PROJECTS ======================= -->
+
 
     <!-- ======================= EMBEDDED PROJECTS ======================= -->
     <section class="projects section" id="embedded-projects">
