@@ -570,3 +570,26 @@ strong { color: var(--white); font-weight: 600; }
     transform: none !important;
     scale: 1 !important;
 }
+
+/* Match Massive MIMO thumbnail to UART and RAM cards */
+
+.mimo-feature-card {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.mimo-feature-card .project-image,
+.mimo-feature-card > img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* No hover zoom for MIMO */
+.mimo-feature-card:hover img {
+    transform: none !important;
+    scale: 1 !important;
+}
