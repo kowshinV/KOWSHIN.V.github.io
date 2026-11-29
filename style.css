@@ -547,24 +547,27 @@ strong { color: var(--white); font-weight: 600; }
 }
 
 
-/* Massive MIMO Featured Project - Image Fit */
+/* Massive MIMO Featured Card - Responsive Image Fit */
 
 .mimo-feature-card {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
     overflow: hidden;
 }
 
+.mimo-feature-card .project-image,
+.mimo-feature-card .project-img,
 .mimo-feature-card > img {
     width: 100%;
-    height: 360px;
-    object-fit: cover;
-    object-position: center;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
     display: block;
-    transform: none !important;
-    scale: 1 !important;
 }
 
-/* Keep MIMO image stable on hover */
-.mimo-feature-card:hover > img {
+/* Disable image zoom only for Massive MIMO */
+.mimo-feature-card:hover img {
     transform: none !important;
     scale: 1 !important;
 }
