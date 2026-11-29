@@ -547,80 +547,7 @@ strong { color: var(--white); font-weight: 600; }
 }
 
 
-/* ---------- FEATURED MASSIVE MIMO PROJECT ---------- */
-
-.mimo-feature-card > img {
-    width: 100%;
-    height: 280px;
-    object-fit: contain;
-    object-position: center;
-    background: #020814;
-    display: block;
-}
-
-.mimo-feature-card {
-    grid-column: 1 / -1;
-    width: min(750px, 100%);
-    margin: 0 auto 12px;
-}
-
-.mimo-feature-card > img {
-    height: 340px;
-    object-fit: cover;
-    object-position: center;
-}
-
-.mimo-feature-card .project-content {
-    padding: 34px;
-}
-
-.mimo-feature-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    width: fit-content;
-    margin-bottom: 14px;
-    padding: 6px 14px;
-    font: 500 12px var(--mono);
-    letter-spacing: .12em;
-    color: var(--green);
-    border: 1px solid rgba(57, 255, 160, .35);
-    background: rgba(57, 255, 160, .06);
-}
-
-.mimo-feature-card h3 {
-    font-family: var(--display);
-    font-size: clamp(1.2rem, 3vw, 1.6rem);
-    margin-bottom: 14px;
-    color: var(--cyan);
-}
-
-.mimo-feature-card .project-content > p {
-    max-width: 75ch;
-    margin-bottom: 20px;
-}
-
-.mimo-feature-card .project-tags {
-    margin-bottom: 22px;
-}
-
-.mimo-feature-card:hover {
-    border-color: var(--green);
-    box-shadow: 0 18px 40px rgba(0, 0, 0, .45),
-                0 0 28px rgba(57, 255, 160, .12);
-}
-
-@media (max-width: 768px) {
-    .mimo-feature-card > img {
-        height: 220px;
-    }
-
-    .mimo-feature-card .project-content {
-        padding: 24px;
-    }
-}
-
-/* Massive MIMO hover image fit fix */
+/* Massive MIMO Featured Project - Image Fit */
 
 .mimo-feature-card {
     overflow: hidden;
@@ -628,23 +555,16 @@ strong { color: var(--white); font-weight: 600; }
 
 .mimo-feature-card > img {
     width: 100%;
-    height: 280px;
-    object-fit: contain !important;
-    object-position: center center !important;
+    height: 360px;
+    object-fit: cover;
+    object-position: center;
     display: block;
-    background: #020814;
-    transition: none !important;
-}
-
-.mimo-feature-card:hover > img {
-    transform: none !important;
-    scale: none !important;
-}
-
-/* Disable hover zoom only for Massive MIMO image */
-.mimo-feature-card > img,
-.mimo-feature-card:hover > img {
     transform: none !important;
     scale: 1 !important;
 }
 
+/* Keep MIMO image stable on hover */
+.mimo-feature-card:hover > img {
+    transform: none !important;
+    scale: 1 !important;
+}
