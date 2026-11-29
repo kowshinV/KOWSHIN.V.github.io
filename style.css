@@ -546,42 +546,42 @@ strong { color: var(--white); font-weight: 600; }
     .reveal { opacity: 1; transform: none; }
 }
 
-/* Massive MIMO - Featured Project Card */
+/* Massive MIMO Project Image - Proper Responsive Fit */
+
 .mimo-feature-card {
-    grid-column: 1 / -1 !important;
-    width: 75% !important;
-    max-width: 850px !important;
-    margin: 0 auto 30px auto !important;
+    width: 100%;
+    max-width: none;
+    margin: 0;
     overflow: hidden;
 }
 
-/* MIMO Image */
+/* MIMO image */
 .mimo-feature-card img {
-    width: 100% !important;
-    height: 230px !important;
-    object-fit: cover !important;
-    object-position: center !important;
     display: block;
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: center;
+    transform: none !important;
+    scale: 1 !important;
 }
 
-/* Disable hover zoom only for MIMO */
+/* Disable hover zoom for MIMO */
 .mimo-feature-card:hover img {
     transform: none !important;
     scale: 1 !important;
 }
 
-/* Desktop layout */
+/* Desktop: MIMO card spans full grid width */
 @media (min-width: 992px) {
     .mimo-feature-card {
-        grid-column: 1 / -1 !important;
-        width: 75% !important;
-        max-width: 850px !important;
+        grid-column: 1 / -1;
     }
-}
 
-/* Mobile */
-@media (max-width: 768px) {
-    .mimo-feature-card {
-        width: 100% !important;
+    .mimo-feature-card img {
+        width: 100%;
+        height: auto !important;
+        object-fit: contain !important;
     }
 }
