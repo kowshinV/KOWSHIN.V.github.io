@@ -620,3 +620,33 @@ strong { color: var(--white); font-weight: 600; }
     }
 }
 
+/* Massive MIMO hover image fit fix */
+
+.mimo-feature-card {
+    overflow: hidden;
+}
+
+.mimo-feature-card > img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain !important;
+    object-position: center center !important;
+    display: block;
+    background: #020814;
+    transition: none !important;
+}
+
+.mimo-feature-card:hover > img {
+    transform: none !important;
+    scale: none !important;
+}
+
+/* Prevent image clipping during card hover */
+.mimo-feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.mimo-feature-card .project-content {
+    overflow: visible;
+}
+
